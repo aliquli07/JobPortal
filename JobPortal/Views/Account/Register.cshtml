@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Register";
+}
+
+<h2>Register</h2>
+
+<form method="post">
+
+    <div>
+        <label>Name</label>
+        <input type="text" name="Name" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input type="text" name="Email" />
+    </div>
+
+    <div>
+        <label>Password</label>
+        <input type="password" name="Password" />
+    </div>
+
+    <div>
+        <label>User Type</label>
+
+        <select name="UserType">
+            <option value="Person">Fiziki Sexs</option>
+            <option value="Company">Huquqi Sexs</option>
+        </select>
+
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>

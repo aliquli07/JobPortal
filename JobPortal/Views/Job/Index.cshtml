@@ -1,0 +1,18 @@
+﻿@model List<JobPortal.Models.Job>
+
+<h2>Job List</h2>
+
+@foreach (var job in Model)
+{
+    <div style="border:1px solid gray; margin:10px; padding:10px">
+
+        <h3>@job.Title</h3>
+
+        <p>Location: @job.Location</p>
+
+        <p>Salary: @job.Salary</p>
+
+        <a href="/Job/Details/@job.Id">Details</a>
+
+    </div>
+}

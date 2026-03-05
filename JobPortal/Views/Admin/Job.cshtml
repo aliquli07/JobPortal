@@ -1,0 +1,18 @@
+﻿@model List<JobPortal.Models.Job>
+
+<h2>Pending Jobs</h2>
+
+@foreach (var job in Model)
+{
+    <div style="border:1px solid gray; padding:10px; margin:10px">
+
+        <h3>@job.Title</h3>
+
+        <p>@job.Location</p>
+
+        <p>@job.Salary</p>
+
+        <a href="/Admin/Approve/@job.Id">Approve</a>
+
+    </div>
+}
